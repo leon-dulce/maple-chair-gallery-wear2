@@ -1,0 +1,1 @@
+WEAR({"id":3016238,"n":"未命名椅子","s":"Chair","seat":{"a":"sit","at":[0,0],"b":[[[0,-1,-2,100]]],"t":[],"he":1,"mob":{"fr":[{"d":100,"a":"stand1","k":0,"at":[-176,-60],"b":[],"t":[]}]}},"img":["data:image/webp;base64,UklGRiAAAABXRUJQVlA4TBMAAAAvA8AAEA8QERMRQkiQQmxG9D9iAA=="]});

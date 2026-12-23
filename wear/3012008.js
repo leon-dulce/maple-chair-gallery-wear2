@@ -1,0 +1,1 @@
+WEAR({"id":3012008,"n":"未命名椅子","s":"Chair","seat":{"a":"sit","at":[0,0],"b":[[[0,11,14,100]]],"t":[]},"img":["data:image/webp;base64,UklGRpoAAABXRUJQVlA4TI4AAAAvG8ACEI9AkG2bmkIVrnCCbNtUFaZwhRNk26aqMIUrXCCQpLC/4wwR4mi7/0QiSAUqABVlHwUOIklSpLn+n+Ud8C932UFE/yeA8JBg7nasJaWUM6D9YvqPGejl4oQLCPhdxJSIkC4G5gwa6sUtOQ/McfiyjNpmWkUkBeYMIlTRJlNtMlapM2S5WVNgzngL"]});
